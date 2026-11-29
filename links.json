@@ -42,6 +42,7 @@
  "2074369": "https://lemida.biu.ac.il/mod/assign/view.php?id=3235217",
  "2074370": "https://lemida.biu.ac.il/mod/assign/view.php?id=3235218",
  "2074371": "https://lemida.biu.ac.il/mod/assign/view.php?id=3235219",
+ "2074372": "https://lemida.biu.ac.il/mod/assign/view.php?id=3235220",
  "2074627": "https://lemida.biu.ac.il/mod/zoom/view.php?id=3190144",
  "2074628": "https://lemida.biu.ac.il/mod/zoom/view.php?id=3190144",
  "2074629": "https://lemida.biu.ac.il/mod/zoom/view.php?id=3190144",
@@ -66,6 +67,7 @@
  "2108300": "https://lemida.biu.ac.il/mod/assign/view.php?id=3290971",
  "2113423": "https://lemida.biu.ac.il/mod/quiz/view.php?id=3297249",
  "2113424": "https://lemida.biu.ac.il/mod/quiz/view.php?id=3297251",
+ "2113425": "https://lemida.biu.ac.il/mod/quiz/view.php?id=3297253",
  "2117169": "https://lemida.biu.ac.il/mod/assign/view.php?id=3300930",
  "2118838": "https://lemida.biu.ac.il/mod/assign/view.php?id=3304045",
  "2120968": "https://lemida.biu.ac.il/mod/vpl/view.php?id=3297262",
@@ -82,5 +84,7 @@
  "2129102": "https://lemida.biu.ac.il/mod/vpl/view.php?id=3297265",
  "2130924": "https://lemida.biu.ac.il/mod/assign/view.php?id=3326052",
  "2130929": "https://lemida.biu.ac.il/mod/assign/view.php?id=3326075",
- "2131186": "https://lemida.biu.ac.il/mod/assign/view.php?id=3326992"
+ "2131186": "https://lemida.biu.ac.il/mod/assign/view.php?id=3326992",
+ "2132665": "https://lemida.biu.ac.il/mod/vpl/view.php?id=3297268",
+ "2133497": "https://lemida.biu.ac.il/mod/quiz/view.php?id=3332408"
 }
